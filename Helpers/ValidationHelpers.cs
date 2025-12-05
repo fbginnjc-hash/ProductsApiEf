@@ -10,14 +10,16 @@ public static class ValidationHelpers
         var results = new List<ValidationResult>();
         var context = new ValidationContext(product);
 
-        bool isValid = Validator.TryValidateObject(product, context, results, validateAllProperties: true);
+        bool isValid = Validator.TryValidateObject(
+            product,
+            context,
+            results,
+            validateAllProperties: true
+        );
 
         if (isValid)
-        {
-            return null; // no problems
-        }
+            return null;
 
-        // Build a dictionary like: { "Name": ["Name is required"], "Price": ["Price must be > 0"] }
         var errors = results
             .GroupBy(r => r.MemberNames.FirstOrDefault() ?? string.Empty)
             .ToDictionary(

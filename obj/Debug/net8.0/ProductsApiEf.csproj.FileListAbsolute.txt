@@ -126,3 +126,12 @@
 /Users/foxwalker/CodingProjects/ProductsApiEf/obj/Debug/net8.0/ProductsApiEf.pdb
 /Users/foxwalker/CodingProjects/ProductsApiEf/obj/Debug/net8.0/ProductsApiEf.genruntimeconfig.cache
 /Users/foxwalker/CodingProjects/ProductsApiEf/obj/Debug/net8.0/ref/ProductsApiEf.dll
+/Users/foxwalker/CodingProjects/ProductsApiEf/obj/Debug/net8.0/ProductsApiEf.sourcelink.json
+/Users/foxwalker/CodingProjects/ProductsApiEf/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/Users/foxwalker/CodingProjects/ProductsApiEf/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/foxwalker/CodingProjects/ProductsApiEf/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/foxwalker/CodingProjects/ProductsApiEf/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/Users/foxwalker/CodingProjects/ProductsApiEf/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/Users/foxwalker/CodingProjects/ProductsApiEf/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/foxwalker/CodingProjects/ProductsApiEf/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/Users/foxwalker/CodingProjects/ProductsApiEf/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
